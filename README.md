@@ -33,7 +33,7 @@ const priya05_git: Developer = {
 };
 ```
 
-> Frontend or full-stack engineer
+> Full-stack engineer
 > 
 > **Collaborations welcome when they are meaningful 🤝**
 
