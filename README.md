@@ -4,13 +4,9 @@
 
 <br/>
 
-
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=100&lines=Full-stack%20engineer;Building%20with%20Jupyter%20Notebook%20%C2%B7%20HTML%20%C2%B7%20Python;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80;Engineering%20student%20at%20Asansol%20Engineering%20College;Currently%20learning%20Java;Ask%20me%20about%20C%20%C2%B7%20Python%20%C2%B7%20Web%20Dev%20;CCurious%20mind%20%C2%B7%20Lifelong%20learner%20%C2%B7%20Turning%20ideas%20into%20real%20projects" alt="" /></a>
-
 <br/>
-
 <a href="https://github.com/priya05-git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/8_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="8 followers" />
