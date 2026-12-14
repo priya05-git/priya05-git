@@ -1,8 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Priya Bouri</h1>
 
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=priya05-git&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/map-graph?username=priya05-git&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Priya Bouri's projects" />
@@ -55,13 +53,6 @@ Hi I`m Priya Bouri<br>🔭 I’m currently studying at Asansol Engineering colle
 
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/priya-bouri-095b69329" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:priyabouri47@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a><a href="https://www.discord.gg/2Rjk4Ze2" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Discord.svg" alt="Discord" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
-</picture>
-
 
 
 <div align="center">
