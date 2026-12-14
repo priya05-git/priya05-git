@@ -1,116 +1,69 @@
-<div align="center">
-
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=priya05-git&theme=neon&role=Full-stack%20engineer&location=India&v=readme-reference-2" width="100%" alt="Priya Bouri profile banner" />
-
-<br/>
-
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=100&lines=Full-stack%20engineer;Building%20with%20Jupyter%20Notebook%20%C2%B7%20HTML%20%C2%B7%20Python;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80;Engineering%20student%20at%20Asansol%20Engineering%20College;Currently%20learning%20Java;Ask%20me%20about%20C%20%C2%B7%20Python%20%C2%B7%20Web%20Dev%20;CCurious%20mind%20%C2%B7%20Lifelong%20learner%20%C2%B7%20Turning%20ideas%20into%20real%20projects" alt="" /></a>
-<br/>
-<a href="https://github.com/priya05-git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/8_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="8 followers" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=priya05-git&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## ⚡ whoami
-
-```typescript
-const priya05_git: Developer = {
-  name:      "Priya Bouri",
-  role:      "Frontend or full-stack engineer",
-  location:  "India",
-  currently: "building in public",
-  stack:     ["Jupyter Notebook", "HTML", "Python", "JavaScript", "CSS", "Java"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-  
-};
-```
-
-> Full-stack engineer
-> 
-> **Collaborations welcome when they are meaningful 🤝**
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=priya05-git&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🌐 Socials:
-<a href="https://www.linkedin.com/in/priya-bouri-095b69329" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
-</a>
-<a href="mailto:priyabouri47@gmail.com" target="_blank">
-  <img src="https://skillicons.dev/icons?i=Email" height="50" />
-</a>
-<a href="https://mastodon.social/@Priya Bouri" target="_blank">
-  <img src="https://skillicons.dev/icons?i=MASTODON" height="50" />
-</a>
-<a href="https://www.instagram.com/cutiepriya24?igsh=MTg4eHlvMmZnazZvOA==" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" height="50" />
-</a>
-<a href="https://discord.gg/2Rjk4Ze2" target="_blank">
-  <img src="https://skillicons.dev/icons?i=discord" height="50" />
-</a>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Priya Bouri</h1>
 
 
-## ⚔️ Tech Arsenal
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=priya05-git&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=priya05-git&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Priya Bouri's projects" />
+</picture>
 
-<img src="https://skillicons.dev/icons?i=c,python,gcp,ejs,nextjs,nodejs,mongodb,mysql,html,js,css,java,powershell&perline=8&theme=dark" alt="Tech Stack" />
+# 💫 About Me:
+Hi I`m Priya Bouri<br>🔭 I’m currently studying at Asansol Engineering college<br>🌱 I’m currently learning Java<br>💬 Ask me about C, Python, web dev basics<br><br>⚡ Curious mind | lifelong learner | passionate about learning new skills and turning ideas into real project
 
-<br/><br/>
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
-
-<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&amp;labelColor=0d1117" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&amp;labelColor=0d1117" alt="Java" /> <img src="https://img.shields.io/badge/Solidity-AA6746?style=for-the-badge&amp;labelColor=0d1117" alt="Solidity" /> <img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=priya05-git&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
+## 📊 GitHub Stats & Trophies
 <p align="center">
-<img src="https://www.gitskins.com/api/section/projects?username=priya05-git&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&v=showcase-projects-2" alt="Priya Bouri projects visual" />
-</p>
-<details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
-
-<br/>
-
-- **IPL_2025-Match-Analysis** — Featured work · <a href="https://github.com/priya05-git/IPL_2025-Match-Analysis"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **JAVA-PROGRAMS** — Featured work · <a href="https://github.com/priya05-git/JAVA-PROGRAMS"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</details>
-
-<p align="center">
-<img src="https://www.gitskins.com/api/section/stats?username=priya05-git&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199501534%3Fu%3D56a2f18b7be72ba57e64c22e5fb0bd90917b3d87%26v%3D4&v=showcase-stats-4" alt="Priya Bouri stats visual" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=priya05-git&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=priya05-git&theme=github-dark&mode=dark" alt="priya05-git's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=priya05-git&theme=nightowl&hide_border=true&cache_seconds=86400" alt="priya05-git's GitHub Streak" width="49%" />
 </p>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=priya05-git&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=priya05-git&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=priya05-git&theme=github-dark&mode=dark" alt="Priya Bouri's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" alt="priya05-git's Activity Graph" />
+</p>
 
 
-## 🏆 Beyond the Code
 
-* 🧠 **Profile signal:** 240 contributions in the last year
-* 🚀 **Builder energy:** 32 public repositories
-* ⭐ **Community signal:** 2 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=priya05-git&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img </p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/priya-bouri-095b69329" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:priyabouri47@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a><a href="https://www.discord.gg/2Rjk4Ze2" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Discord.svg" alt="Discord" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=priya05-git&theme=github-dark&mode=dark" />
+</picture>
+
+
 
 <div align="center">
-
-## 🤝 Let's Build Something Meaningful
-
-I build useful software and enjoy turning ambitious ideas into working products.
-
-<a href="https://github.com/priya05-git"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
-
-<br/><br/>
-
-***⭐ From [Priya Bouri](https://github.com/priya05-git) · built with code, AI & a little chaos 😈***
-
+  <!---->
 </div>
